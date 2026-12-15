@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+anthropic>=2.0   # optional: only used if you configure Claude as a language engine
+pydantic>=2
+pytest>=8
+httpx>=0.27

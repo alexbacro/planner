@@ -1,0 +1,20 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.claude/
+
+# Personal data: never commit
+# the real database, backups, server log, uploaded photos
+data/
+*.db
+*.db.bak*
+*.log
+# photos of my room
+room layout/
+*.HEIC
+*.heic
+# personal gift list
+docs/ROOM_DECOR.md

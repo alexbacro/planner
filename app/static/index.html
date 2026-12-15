@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planner</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Command band: the same on every page (nav + ask bar + pending changes), visually separate from content. -->
+  <div id="band">
+    <div class="band-in">
+      <header>
+        <div class="brand"><span id="date-label">Planner</span></div>
+        <nav id="tabs">
+          <button data-tab="today">Today</button>
+          <button data-tab="week">Week</button>
+          <button data-tab="sleep"><i class="dot k-sleep"></i>Sleep</button>
+          <button data-tab="fitness"><i class="dot k-workout"></i>Fitness</button>
+          <button data-tab="food"><i class="dot k-meal"></i>Food</button>
+          <button data-tab="activities"><i class="dot k-activity"></i>Activities</button>
+          <button data-tab="settings">Settings</button>
+          <button id="quit" class="quit" title="Quit Planner (stops the server; open the app to start again)" aria-label="Quit Planner">⏻</button>
+        </nav>
+      </header>
+      <form id="ask" autocomplete="off">
+        <button type="button" id="mic" aria-label="Dictate" data-tip="Talk (⌥Space)"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button>
+        <div class="field">
+          <div id="wave" aria-hidden="true"></div>
+          <input id="ask-input" placeholder="Tell me what's going on: “interview fri 9am downtown”, “climbing sat afternoon”, “had orange chicken for lunch”">
+        </div>
+        <button type="submit" id="send">Send</button>
+      </form>
+      <div id="ask-status" class="small"></div>
+      <section id="proposals"></section>
+    </div>
+    <div id="shimmer"></div>
+  </div>
+
+  <main>
+    <div id="sample-banner" hidden></div>
+    <section id="tab-today" class="tab"></section>
+    <section id="tab-week" class="tab"></section>
+    <section id="tab-sleep" class="tab"></section>
+    <section id="tab-fitness" class="tab"></section>
+    <section id="tab-food" class="tab"></section>
+    <section id="tab-activities" class="tab"></section>
+    <section id="tab-settings" class="tab"></section>
+  </main>
+
+  <div id="scrim"></div>
+  <aside id="drawer" aria-modal="true" role="dialog">
+    <button class="icon close" id="drawer-close" aria-label="Close">✕</button>
+    <div id="drawer-body"></div>
+  </aside>
+  <div id="tip" role="tooltip"></div>
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
