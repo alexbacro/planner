@@ -1,8 +1,6 @@
 # CLAUDE.md
 
-This project has two parts:
-1. **Room decor and alarm clock gift list:** `docs/ROOM_DECOR.md` (local only, git-ignored). The room photos are in `room layout/` as HEIC files (git-ignored); convert them with `sips -s format jpeg` to view.
-2. **Planner app:** a local web app covering sleep, calendar, food and fitness. It's single-user and runs on the owner's Mac.
+**Planner:** a local web app covering sleep, calendar, food and fitness. It's single-user and runs on the owner's Mac.
 
 ## Commands
 ```sh
@@ -74,4 +72,4 @@ Python 3.12 in `.venv`, created with `/opt/homebrew/bin/python3.12`. System pyth
 - The workout split lives in settings: `workout_plan` (split → `[sets, exercise, note]`, editable in Settings) and `workout_extra_min` (legs +20 for the hamstring stretch). The owner calls shoulders/arms "Sharms". Sessions now log sets per exercise (no weight/reps yet); sets per muscle come from logged detail, falling back to the plan (`stats.EXERCISE_MUSCLES`). At every-other-day frequency each muscle gets about 6–10 sets a week, which is below the 10–20 band. Worth raising with the owner.
 - Body weight, protein per lb and the calorie target live in Settings (the owner's real values are in their DB, not in code or docs). The calorie target hasn't been confirmed against their goal.
 - Restaurant seed data should be verified (closures). Trader Joe's nutrition numbers are approximate.
-- Git repo (GitHub). `data/`, `room layout/` and the personal gift list are git-ignored: never commit the DB, logs, uploads or room photos. Commit only when the owner asks. Screenshots in `docs/screenshots/` come from a throwaway sample-only DB (`scripts/screenshots.py`), never the real one.
+- Public git repo (github.com/alexbacro/planner). `data/` and other personal files are git-ignored: never commit the DB, logs, uploads or anything personal. Commit only when the owner asks. Screenshots in `docs/screenshots/` come from a throwaway sample-only DB (`scripts/screenshots.py`), never the real one.
